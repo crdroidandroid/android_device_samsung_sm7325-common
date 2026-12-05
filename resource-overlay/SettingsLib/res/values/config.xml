@@ -4,6 +4,11 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+
+    <!-- Threshold in micro watts above which a charger is rated as "slow" -->
+    <integer name="config_chargingSlowlyThreshold">1080</integer>    
+
     <!-- Threshold in micro watts above which a charger is rated as "fast"; 2.16A @ 5V  -->
-    <integer name="config_chargingFastThreshold">10800000</integer>
+    <integer name="config_chargingFastThreshold">5000</integer>
+
 </resources>
